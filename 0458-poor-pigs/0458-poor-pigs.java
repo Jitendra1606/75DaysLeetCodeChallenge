@@ -4,7 +4,7 @@ class Solution {
         int tests = ((minutesToTest / minutesToDie) + 1);
 
         while(Math.pow(tests, pigs) < buckets) {
-            pigs += 1;
+            pigs++;
         }
 
         return pigs;
